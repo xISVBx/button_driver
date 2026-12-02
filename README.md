@@ -1,5 +1,7 @@
 # Driver de un pulsador para Raspberry Pi 5
 
+**Español** | [English](README.en.md)
+
 Vas a escribir un módulo del kernel, agregarle una lectura de GPIO17 y, por último, detectar pulsaciones mediante interrupciones. Cada fase tiene su propio proyecto CMake. En la carpeta de práctica empezarás cada fase a partir del driver que escribiste en la anterior. Las carpetas `kernel/fase1`, `kernel/fase2` y `kernel/fase3` contienen el resultado de cada fase para consultar si te trabas.
 
 ## Paso 0 · Conectar y probar el pulsador
